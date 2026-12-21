@@ -1,43 +1,58 @@
 1
 00:00:00,000 --> 00:00:02,600
-Hello hello, mình đi hái cau về
+Hello hello, mình đi
+hái cà về
 
 2
-00:00:03,500 --> 00:00:05,300
-Lâu lắm rồi không đi qua cái bụi chuối này
+00:00:03,500 --> 00:00:05,400
+Lâu lắm rồi không đi qua
+cái bụi chuối này
 
 3
-00:00:05,300 --> 00:00:07,000
-Tự nhiên đi ngang qua thấy một cây chuối
+00:00:05,400 --> 00:00:07,200
+Tự nhiên đi ngang qua
+thấy một cây chuối
 
 4
-00:00:15,600 --> 00:00:18,900
-Buổi trưa đi hái cau về mà thấy bụi chuối như này
+00:00:08,900 --> 00:00:11,400
+Có một cây chuối
+nó đang đổ xuống
 
 5
-00:00:18,900 --> 00:00:22,800
-thì chắc cũng đỡ đói một phần, lát về ăn cơm ít hơn
+00:00:15,800 --> 00:00:18,900
+Bữa trưa đi hái cà về
+mà thấy bụi chuối như này
 
 6
-00:00:24,300 --> 00:00:25,600
-Chín rồi này!
+00:00:19,900 --> 00:00:21,400
+Chắc cũng đỡ đói
+một phần
 
 7
-00:00:34,200 --> 00:00:37,900
-Chuối này không ngọt lắm, nhưng mà cũng ngon
+00:00:21,400 --> 00:00:23,000
+Lát về ăn cơm
+ít hơn
 
 8
-00:00:52,000 --> 00:00:53,800
-Chim ăn hết phân nửa rồi
+00:00:24,000 --> 00:00:25,400
+Chín nè!
 
 9
-00:00:53,900 --> 00:00:56,500
-Còn được mấy trái
+00:00:34,400 --> 00:00:36,000
+Chuối này
+không ngọt lắm
 
 10
-00:01:18,500 --> 00:01:19,800
-Đi về thôi!
+00:00:36,000 --> 00:00:38,700
+Nhưng mà cũng ngon,
+cũng ngon
 
 11
-00:01:28,500 --> 00:01:30,000
-Ngon!
+00:00:51,700 --> 00:00:53,900
+Chim ăn hết
+phân nửa rồi
+
+12
+00:00:55,300 --> 00:00:57,000
+Còn được
+mấy trái

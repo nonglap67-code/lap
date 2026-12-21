@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Be Vietnam Pro ExtraBold,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,6,3,2,30,30,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.60,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Hello hello, mình đi\Nhái {\c&H00D7FF&}cà{\c&HFFFFFF&} về
+Dialogue: 0,0:00:03.50,0:00:05.40,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Lâu lắm rồi không đi qua\Ncái bụi {\c&H00D7FF&}chuối{\c&HFFFFFF&} này
+Dialogue: 0,0:00:05.40,0:00:07.20,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Tự nhiên đi ngang qua\Nthấy một {\c&H00D7FF&}cây chuối
+Dialogue: 0,0:00:08.90,0:00:11.40,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Có một cây chuối\Nnó đang {\c&H00D7FF&}đổ xuống
+Dialogue: 0,0:00:15.80,0:00:18.90,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Bữa trưa đi hái cà về\Nmà thấy {\c&H00D7FF&}bụi chuối{\c&HFFFFFF&} như này
+Dialogue: 0,0:00:19.90,0:00:21.40,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Chắc cũng {\c&H00D7FF&}đỡ đói{\c&HFFFFFF&}\Nmột phần
+Dialogue: 0,0:00:21.40,0:00:23.00,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Lát về ăn cơm\N{\c&H00D7FF&}ít hơn
+Dialogue: 0,0:00:24.00,0:00:25.40,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}{\c&H00D7FF&}Chín{\c&HFFFFFF&} nè!
+Dialogue: 0,0:00:34.40,0:00:36.00,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Chuối này\Nkhông {\c&H00D7FF&}ngọt{\c&HFFFFFF&} lắm
+Dialogue: 0,0:00:36.00,0:00:38.70,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Nhưng mà cũng {\c&H00D7FF&}ngon{\c&HFFFFFF&},\Ncũng ngon
+Dialogue: 0,0:00:51.70,0:00:53.90,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}{\c&H00D7FF&}Chim{\c&HFFFFFF&} ăn hết\Nphân nửa rồi
+Dialogue: 0,0:00:55.30,0:00:57.00,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Còn được\Nmấy {\c&H00D7FF&}trái
