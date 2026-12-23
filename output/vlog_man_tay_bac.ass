@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Be Vietnam Pro ExtraBold,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,6,3,2,30,30,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Cho mọi người xem\N{\c&H00D7FF&}mận Tây Bắc
+Dialogue: 0,0:00:02.00,0:00:03.90,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}trồng tại {\c&H00D7FF&}Tây Nguyên{\c&HFFFFFF&} nha
+Dialogue: 0,0:00:04.20,0:00:05.20,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Đây là cuối mùa rồi
+Dialogue: 0,0:00:05.20,0:00:07.30,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Mà giờ nó vẫn còn\Nđang có một {\c&H00D7FF&}trái{\c&HFFFFFF&} đây
+Dialogue: 0,0:00:07.40,0:00:08.50,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Cho mọi người xem này
+Dialogue: 0,0:00:08.60,0:00:10.00,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Trái dưới cây này
+Dialogue: 0,0:00:10.10,0:00:11.60,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Đây là {\c&H00D7FF&}mận{\c&HFFFFFF&} nha
+Dialogue: 0,0:00:11.80,0:00:14.80,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Bây giờ mình bứt
+Dialogue: 0,0:00:14.90,0:00:16.10,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}{\c&H00D7FF&}Ăn thử{\c&HFFFFFF&}\Nmọi người xem
+Dialogue: 0,0:00:16.10,0:00:18.95,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Cái này là nó\N{\c&H00D7FF&}gần chín{\c&HFFFFFF&} rồi
+Dialogue: 0,0:00:19.00,0:00:20.10,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Hơi {\c&H00D7FF&}tím tím{\c&HFFFFFF&} rồi này
+Dialogue: 0,0:00:20.10,0:00:22.40,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Nhưng mà nó\Nchưa chín lắm
+Dialogue: 0,0:00:22.60,0:00:25.00,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Còn một, hai quả
+Dialogue: 0,0:00:25.00,0:00:27.10,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Còn mấy quả
+Dialogue: 0,0:00:27.30,0:00:32.30,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Nhưng mà cái dòng này\N{\c&H00D7FF&}mận Tây Bắc
+Dialogue: 0,0:00:32.40,0:00:34.50,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Trồng tại Tây Nguyên thì\Nkhông được {\c&H00D7FF&}ngọt{\c&HFFFFFF&} lắm đâu
+Dialogue: 0,0:00:34.60,0:00:36.25,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Nó khá là {\c&H00D7FF&}chua{\c&HFFFFFF&} đấy
+Dialogue: 0,0:00:36.80,0:00:39.30,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Cũng {\c&H00D7FF&}ngọt ngọt{\c&HFFFFFF&},\Nkhông chua lắm
+Dialogue: 0,0:00:46.10,0:00:48.60,Sub,,0,0,0,,{\fscx80\fscy80\t(0,130,\fscx100\fscy100)\fad(60,80)}Mận Tây Bắc ở Tây Nguyên\Ncũng ăn được, {\c&H00D7FF&}ngon!
